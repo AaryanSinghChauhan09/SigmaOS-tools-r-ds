@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-r-ds-maintenance
-description: Maintain SigmaOS-tools-r-ds (system): tools r ds component
+description: "Maintain SigmaOS-tools-r-ds (system): tools r ds component"
 ---
 
 # SigmaOS-tools-r-ds Maintenance & Parity Skill
