@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** tools r ds component
+- **Description:** R data frame model and ggplot2 layer builder for SigmaOS statistics bridge
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-tools-r-ds` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
