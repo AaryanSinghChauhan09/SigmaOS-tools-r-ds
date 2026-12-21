@@ -7,7 +7,7 @@ description = "R data frame model and ggplot2 layer builder for SigmaOS statisti
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["tools-r-ds", "sigmaos-tools-r-ds"]
 depends_on = []
 
 [maturity]
