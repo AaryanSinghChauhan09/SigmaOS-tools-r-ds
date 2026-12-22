@@ -1,6 +1,6 @@
 # SigmaOS-tools-r-ds
 
-- **Description:** tools r ds component
+- **Description:** R data frame model and ggplot2 layer builder for SigmaOS statistics bridge
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~188 non-empty LOC
 - **Tests:** `tests/` present
