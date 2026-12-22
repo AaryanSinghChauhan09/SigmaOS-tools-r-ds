@@ -4,7 +4,7 @@ tools r ds component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `tools-r-ds`, `sigmaos-tools-r-ds`
 - **Maturity:** Implemented
 - **Language:** rust
 
