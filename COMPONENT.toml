@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "R data frame model and ggplot2 layer builder for SigmaOS statistics bridge"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
