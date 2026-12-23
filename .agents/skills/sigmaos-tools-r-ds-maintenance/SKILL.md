@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-tools-r-ds` code, tests, manifests, o
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "tools-r-ds", "sigmaos-tools-r-ds" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
